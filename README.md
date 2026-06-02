@@ -163,6 +163,38 @@ disease-detection/
 
 The model can be provided separately upon request.
 
+
+## Live Deployments
+🌐 Frontend (React App)
+
+Smart AgroVerse Live Demo- "https://smart-agro-verse.vercel.app?utm_source=chatgpt.com"
+
+🤖 AI Chatbot Backend (Flask)
+
+AgroSense Chatbot API- "https://agriculture-chatbot-t94b.onrender.com?utm_source=chatgpt.com'
+
+🌿 Plant Disease Detection API
+
+Disease Detection API- "https://nikitab12-plant-disease-api.hf.space?utm_source=chatgpt.com"
+
+🧠 Django Backend
+
+AgroSense Backend- "https://nikita118.pythonanywhere.com?utm_source=chatgpt.com"
+
+⛓️ Blockchain Smart Contract
+
+Contract Address:
+0xBBfde68C6eCe076b4b3Bc5b3d4b2fCe6A848d82A
+
+Wallet Address:
+0x0F92BAdc4aade0AbF0350975e64e4c8D10164192
+
+Smart Contract Code:
+https://repo.sourcify.dev/80002/0xBBfde68C6eCe076b4b3Bc5b3d4b2fCe6A848d82A?utm_source=chatgpt.com
+
+Blockchain Explorer:
+https://amoy.polygonscan.com/address/0xBBfde68C6eCe076b4b3Bc5b3d4b2fCe6A848d82A?utm_source=chatgpt.com
+
 ## Author
 
 **Niharika**
