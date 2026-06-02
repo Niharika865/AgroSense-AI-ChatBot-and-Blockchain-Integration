@@ -1,0 +1,11 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.env
+.idea/
+uploads/
+db.sqlite3
+response_audio.mp3
+test.mp3
+disease-detection/plant_disease_model_1_latest.pt

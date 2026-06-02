@@ -1,0 +1,95 @@
+# =========================
+# Django & Python
+# =========================
+
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+*.log
+
+# Django specific
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
+static_root/
+static/
+*.pot
+*.mo
+
+# If you're using Django collectstatic
+/static/
+/media/
+
+# =========================
+# Virtual Environment
+# =========================
+
+venv/
+env/
+ENV/
+.venv/
+.env/
+Pipfile.lock
+poetry.lock
+
+# =========================
+# IDE / Editor Files
+# =========================
+
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+
+# =========================
+# OS generated files
+# =========================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Testing / Coverage
+# =========================
+
+.coverage
+htmlcov/
+.tox/
+.nox/
+pytest_cache/
+.cache/
+junit.xml
+
+# =========================
+# Deployment / Build
+# =========================
+
+build/
+dist/
+*.egg-info/
+.eggs/
+instance/
+*.manifest
+*.spec
+
+# =========================
+# Environment Variables
+# =========================
+
+.env
+*.env
+.env.*
+.envrc
+
+# =========================
+# Miscellaneous
+# =========================
+
+logs/
+tmp/
+temp/
